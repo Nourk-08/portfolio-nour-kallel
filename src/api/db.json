@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@21c-digital.com",
+      "password": "admin123",
+      "name": "Admin 21C",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "user@21c-digital.com",
+      "password": "user123",
+      "name": "User 21C",
+      "role": "user"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "21POS - Gestion de point de vente",
+      "description": "Application mobile et web pour la gestion des ventes et du stock.",
+      "techStack": [
+        "React",
+        "Node.js",
+        "MySQL"
+      ],
+      "githubUrl": "https://github.com/ton-compte/21pos",
+      "liveUrl": "https://21pos.tn",
+      "status": "online"
+    },
+    {
+      "id": "2",
+      "title": "Portfolio 3D Architecture",
+      "description": "Visualisation 3D de façades et d'intérieurs pour clients immobiliers.",
+      "techStack": [
+        "React",
+        "Three.js"
+      ],
+      "githubUrl": "https://github.com/ton-compte/archi-3d",
+      "liveUrl": null,
+      "status": "in-progress"
+    },
+    {
+      "id": "5717",
+      "title": "eya",
+      "description": "eya",
+      "techStack": [
+        "React"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "e7ce",
+      "title": "kkk",
+      "description": "kkkkkkk",
+      "technologies": "kkkkk",
+      "imageUrl": "",
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "b3e0",
+      "title": "eya",
+      "description": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "technologies": "React",
+      "imageUrl": "",
+      "githubUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "46ab",
+      "title": "eya",
+      "description": "karim",
+      "techStack": [
+        "Node.js"
+      ],
+      "status": "online"
+    }
+  ],
+  "formSubmissions": [
+    {
+      "id": "1aa7",
+      "fullName": "eyaa",
+      "email": "eyafersi38@gmail.com",
+      "message": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "priority": "moyenne",
+      "createdAt": "2025-12-12T14:32:51.213Z",
+      "status": "new"
+    },
+    {
+      "id": "74db",
+      "fullName": "eyaa",
+      "email": "eyafersi38@gmail.com",
+      "message": "eyaaaaaaaaaaaaaaaaa fersiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+      "priority": "moyenne",
+      "createdAt": "2025-12-12T15:02:08.029Z",
+      "status": "in-progress"
+    }
+  ]
+}
