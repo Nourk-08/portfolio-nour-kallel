@@ -9,13 +9,14 @@ import {
   FaSignOutAlt,
   FaChevronDown
 } from "react-icons/fa";
-import eyaAvatar from "../../assets/youyou.jpeg";
+import nourAvatar from "../../assets/NOUR.png";
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [avatarError, setAvatarError] = useState(false);
 
   const navigate = useNavigate();
   const location = useLocation();
@@ -36,9 +37,9 @@ const Navbar = () => {
   }, [location.pathname]);
 
   const user = {
-    name: "Eya Fersi",
-    email: "eyafersi38@gmail.com",
-    avatar: eyaAvatar,
+    name: "KALLEL NOUR",
+    email: "nkallel04@gmail.com",
+    avatar: nourAvatar,
     notifications: 3,
   };
 
@@ -73,10 +74,10 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
             <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg shadow-sm group-hover:shadow-md transition-all">
-              <span>EF</span>
+              <span>KN</span>
             </div>
             <span className="hidden sm:block text-gray-900 font-bold text-xl">
-             EYA FERSI
+              KALLEL NOUR
             </span>
           </Link>
 
@@ -141,11 +142,18 @@ const Navbar = () => {
                     }
                     className="flex items-center gap-2 hover:bg-gray-50 p-1.5 pr-3 rounded-lg transition-all"
                   >
-                    <img
-                      className="h-9 w-9 rounded-lg object-cover"
-                      src={user.avatar}
-                      alt={user.name}
-                    />
+                    {!avatarError ? (
+                      <img
+                        className="h-9 w-9 rounded-lg object-cover"
+                        src={user.avatar}
+                        alt={user.name}
+                        onError={() => setAvatarError(true)}
+                      />
+                    ) : (
+                      <div className="h-9 w-9 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold">
+                        KN
+                      </div>
+                    )}
                     <span className="hidden lg:block text-gray-700 font-medium text-sm">
                       {user.name.split(' ')[0]}
                     </span>

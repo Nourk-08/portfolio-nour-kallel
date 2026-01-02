@@ -1,32 +1,31 @@
 import React from 'react';
-import { FaRocket, FaPlay, FaGithub, FaLinkedin, FaCode, FaLaptopCode, FaMobileAlt, FaDatabase, FaTools, FaPalette } from 'react-icons/fa';
-
+import { FaRocket, FaPlay, FaGithub, FaLinkedin, FaCode, FaMobileAlt, FaDatabase, FaTools, FaPalette, FaFlask } from 'react-icons/fa';
 const Hero = () => {
   const user = {
-    name: "Eya Fersi",
+    name: "KALLEL NOUR",
     title: "Full-Stack Developer",
     tagline: "Transformer la créativité en code",
-    description: "Étudiante passionnée par le développement web et les nouvelles technologies. Je crée des solutions innovantes et j'apprends constamment de nouvelles compétences.",
+    description: "Étudiante passionnée par le développement web  en intégrant l'IA . Je crée des solutions innovantes et j'apprends constamment de nouvelles compétences.",
     stats: {
       projects: 10,
       clients: 0,
       support: "24/7"
     },
     socials: {
-      github: "https://github.com/eyafersi",
-      linkedin: "https://www.linkedin.com/in/fersi-eya-511a30239/"
+      github:"https://github.com/Nourk-08",
+      linkedin: "https://www.linkedin.com/in/nour-kallel-7682a0319/"
     },
-    email: "eyafersi38@gmail.com",
+    email: "nkallel04@gmail.com",
     location: "Tunisie"
   };
 
   const skills = [
     { icon: <FaCode />, name: "React.js", description: "Interfaces modernes", color: "from-blue-500 to-cyan-500" },
-    { icon: <FaLaptopCode />, name: "Laravel", description: "Backend robuste", color: "from-red-500 to-orange-500" },
     { icon: <FaMobileAlt />, name: "Flutter", description: "Apps mobiles", color: "from-blue-600 to-sky-500" },
     { icon: <FaDatabase />, name: "MySQL", description: "Bases de données", color: "from-indigo-500 to-blue-500" },
     { icon: <FaTools />, name: "Spring Boot", description: "Java Backend", color: "from-green-500 to-emerald-500" },
-    { icon: <FaPalette />, name: "UI/UX", description: "Design créatif", color: "from-pink-500 to-purple-500" }
+    { icon: <FaPalette />, name: "UI/UX", description: "Design créatif", color: "from-pink-500 to-purple-500" },
+    { icon: <FaFlask />, name: "Flask", description: "Python Backend", color: "from-gray-600 to-gray-800" }
   ];
 
   return (

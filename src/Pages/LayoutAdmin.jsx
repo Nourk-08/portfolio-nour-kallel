@@ -15,19 +15,20 @@ import {
   FaChevronDown
 } from 'react-icons/fa';
 
-import eyaAvatar from "../assets/youyou.jpeg";
+import nourAvatar from "../assets/NOUR.png";
 
 const AdminLayout = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false);
+  const [avatarError, setAvatarError] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
 
   const user = {
-    name: "Eya Fersi",
-    email: "eyafersi38@gmail.com",
-    avatar: eyaAvatar,
+    name: "Nour Kallel",
+    email: "nkallel04@gmail.com",
+    avatar: nourAvatar,
     role: "Administrator",
     notifications: 3,
   };
@@ -73,7 +74,7 @@ const AdminLayout = () => {
             <>
               <Link to="/admin" className="flex items-center gap-2">
                 <div className="w-10 h-10 bg-blue-600 text-white flex items-center justify-center rounded-lg font-bold text-lg">
-                  EF
+                  KN
                 </div>
                 <span className="text-gray-900 font-bold text-xl">Admin</span>
               </Link>
@@ -88,7 +89,7 @@ const AdminLayout = () => {
             <div className="flex flex-col items-center w-full">
               <Link to="/admin">
                 <div className="w-10 h-10 bg-blue-600 text-white flex items-center justify-center rounded-lg font-bold text-lg">
-                  EF
+                  KN
                 </div>
               </Link>
               <button
@@ -155,7 +156,7 @@ const AdminLayout = () => {
             <div className="flex items-center justify-between p-6 border-b border-gray-200">
               <Link to="/admin" className="flex items-center gap-2">
                 <div className="w-10 h-10 bg-blue-600 text-white flex items-center justify-center rounded-lg font-bold text-lg">
-                  EF
+                  KN
                 </div>
                 <span className="text-gray-900 font-bold text-xl">Admin</span>
               </Link>
@@ -233,7 +234,7 @@ const AdminLayout = () => {
 
             <div className="hidden md:flex items-center gap-4 ml-auto">
               
-              <button className="relative p-2 text-gray-600 hover:bg-light">
+              <button className="relative p-2 text-gray-600 hover:bg-gray-50 rounded-lg">
                 <FaBell className="h-5 w-5" />
                 {user.notifications > 0 && (
                   <span className="absolute top-1 right-1 h-4 w-4 text-xs bg-red-500 text-white rounded-full flex items-center justify-center">
@@ -248,7 +249,18 @@ const AdminLayout = () => {
                   onClick={() => setIsProfileDropdownOpen(!isProfileDropdownOpen)}
                   className="flex items-center gap-2 hover:bg-gray-50 p-1.5 pr-3 rounded-lg"
                 >
-                  <img className="h-9 w-9 rounded-lg object-cover" src={user.avatar} alt={user.name} />
+                  {!avatarError ? (
+                    <img 
+                      className="h-9 w-9 rounded-lg object-cover" 
+                      src={user.avatar} 
+                      alt={user.name}
+                      onError={() => setAvatarError(true)}
+                    />
+                  ) : (
+                    <div className="h-9 w-9 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold">
+                      KN
+                    </div>
+                  )}
                   <span className="hidden lg:block text-gray-700 font-medium text-sm">
                     {user.name.split(' ')[0]}
                   </span>
@@ -295,7 +307,18 @@ const AdminLayout = () => {
               <button className="relative p-2 text-gray-600 hover:bg-gray-50 rounded-lg">
                 <FaBell />
               </button>
-              <img className="h-9 w-9 rounded-lg object-cover" src={user.avatar} alt={user.name} />
+              {!avatarError ? (
+                <img 
+                  className="h-9 w-9 rounded-lg object-cover" 
+                  src={user.avatar} 
+                  alt={user.name}
+                  onError={() => setAvatarError(true)}
+                />
+              ) : (
+                <div className="h-9 w-9 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold">
+                  KN
+                </div>
+              )}
             </div>
 
           </div>

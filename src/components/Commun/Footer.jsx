@@ -35,10 +35,10 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { name: "GitHub", icon: <FaGithub />, href: "https://github.com/eyafersi" },
-    { name: "LinkedIn", icon: <FaLinkedin />, href: "https://www.linkedin.com/in/fersi-eya-511a30239/" },
+    { name: "GitHub", icon: <FaGithub />, href: "https://github.com/Nourk-08" },
+    { name: "LinkedIn", icon: <FaLinkedin />, href: "https://www.linkedin.com/in/nour-kallel-7682a0319/" },
     { name: "Twitter", icon: <FaTwitter />, href: "#" },
-    { name: "Email", icon: <FaEnvelope />, href: "mailto:eyafersi38@gmail.com" }
+    { name: "Email", icon: <FaEnvelope />, href: "mailto:nkallel04@gmail.com" }
   ];
 
   return (
@@ -52,9 +52,9 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg shadow-sm">
-                <span>EF</span>
+                <span>KN</span>
               </div>
-              <span className="text-xl font-bold text-gray-900">EYA FERSI</span>
+              <span className="text-xl font-bold text-gray-900">KALLEL NOUR</span>
             </div>
             <p className="text-gray-600 mb-6 leading-relaxed">
               Full-Stack Developer passionate about creating modern and performant digital experiences.
@@ -103,7 +103,7 @@ const Footer = () => {
         <div className="border-t border-gray-200 pt-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-gray-600 text-sm text-center md:text-left">
-              © {currentYear} <span className="font-semibold text-gray-900">Eya Fersi</span>. All rights reserved.
+              © {currentYear} <span className="font-semibold text-gray-900">KALLEL NOUR</span>. All rights reserved.
             </p>
             <div className="flex items-center gap-2 text-sm text-gray-600">
               <span>Made with</span>

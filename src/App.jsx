@@ -6,7 +6,7 @@ import Layout from './Pages/Layout.jsx';
 import Hero from './components/Accueil/Hero.jsx';
 import About from './components/Accueil/About.jsx';
 import Experience from './components/Accueil/Experience.jsx';
-import Projects from './components/Accueil/ProjectsPublic.jsx'; 
+import ProjectsPublic from './components/Accueil/ProjectsPublic.jsx'; 
 import ContactForm from './components/Formulaire/FormulaireG6.jsx';
 import ProjectDetails from './components/Accueil/ProjectDetails.jsx';
 import ProjectsList from './components/Accueil/ProjectList.jsx';
@@ -45,10 +45,11 @@ function App() {
         <Route path="about" element={<About />} />
         <Route path="experience" element={<Experience />} />
         <Route path="contactform" element={<ContactForm />} />
-          <Route path="projects" element={<Projects />} />
-          <Route path="projects" element={<ProjectsList />} />
-          <Route path="projects/:id" element={<ProjectDetails />} />
-
+        {/* CORRECTION : Une seule route pour les projets */}
+        <Route path="projects">
+          <Route index element={<ProjectsPublic />} />
+          <Route path=":id" element={<ProjectDetails />} />
+        </Route>
       </Route>
 
       {/* Auth routes */}

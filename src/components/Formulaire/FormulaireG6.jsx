@@ -333,7 +333,7 @@ const handleSubmit = async () => {
                     </div>
                     <div className="flex-1">
                       <h3 className="text-xl font-bold text-gray-900 mb-2">Email</h3>
-                      <p className="text-gray-700 font-medium">eyafersi38@gmail.com</p>
+                      <p className="text-gray-700 font-medium">nkallel04@gmail.com</p>
                     </div>
                   </div>
                 </div>
@@ -345,7 +345,7 @@ const handleSubmit = async () => {
                     </div>
                     <div className="flex-1">
                       <h3 className="text-xl font-bold text-gray-900 mb-2">Téléphone</h3>
-                      <p className="text-gray-700 font-medium">+216 25 536 716</p>
+                      <p className="text-gray-700 font-medium">+216 21 784 401</p>
                     </div>
                   </div>
                 </div>

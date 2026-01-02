@@ -1,125 +1,138 @@
 import React from 'react';
-import { FaBriefcase, FaCalendar, FaMapMarkerAlt, FaStar, FaCheckCircle } from 'react-icons/fa';
+import { FaBriefcase, FaCalendar, FaMapMarkerAlt, FaStar, FaCheckCircle, FaGraduationCap, FaProjectDiagram, FaUniversity } from 'react-icons/fa';
 
 const Experience = () => {
   const user = {
-    name: "Eya Fersi",
-    title: "Full-Stack Developer",
-    email: "eyafersi38@gmail.com",
-    phone: "+216 25536716",
+    name: "Nour Kallel",
+    title: "Étudiante en Génie Logiciel et Systèmes d'Information",
+    email: "nkallel04@gmail.com",
+    phone: "+216 21 784 401",
     location: "Tunisie",
-    experience: "Plusieurs années",
-    availability: "Disponible immédiatement",
-    bio: "Développeuse passionnée, spécialisée en React, Laravel, Spring Boot, MySQL. Expérience dans la création d'applications web, mobiles, et plateformes modernes.",
+    experience: "Projets académiques et stage",
+    availability: "À la recherche d'un stage PFE",
+    bio: "Étudiante passionnée par le développement web et l'intelligence artificielle. Création de solutions innovantes avec React, Spring Boot, .NET, Flutter et intégration d'IA.",
     
     experiences: [
       {
         id: 1,
-        period: "2025",
-        role: "Développeur Backend – Consultation des Formations (PFA)",
-        company: "Projet Académique",
-        location: "Tunisie",
-        type: "Stage Professionnel",
+        period: "Juin 2025 - Juillet 2025",
+        role: "Développeuse d'application web avec IA",
+        company: "Centre de Recherches Numériques Sfax",
+        location: "Sfax, Tunisie",
+        type: "Stage d'été",
         description:
-          "Développement backend d'une application de consultation et réservation de formations, avec gestion des rôles et authentification.",
+          "Développement d'une application web en intégrant l'intelligence artificielle pour la détection d'oliviers sur images satellites.",
         achievements: [
-          "Création de l'API REST pour la gestion des formations et réservations",
-          "Mise en place de l'authentification sécurisée",
-          "Développement des fonctionnalités Admin",
-          "Intégration MySQL / phpMyAdmin"
+          "Participation au développement d'un projet de détection d'oliviers sur images satellites",
+          "Utilisation de Python pour le traitement d'images et l'IA",
+          "Apprentissage du deep learning (ANN, CNN, ResNet, ResNet18)",
+          "Intégration HTML et Bootstrap pour l'interface utilisateur"
         ],
-        technologies: ["Laravel", "MySQL", "API REST", "Authentification"],
-        color: "from-red-500 to-orange-500"
+        technologies: ["Python", "HTML", "Bootstrap", "Deep Learning", "IA"],
+        color: "from-green-600 to-emerald-500"
       },
       {
         id: 2,
-        period: "2024",
-        role: "Développeur Backend – Plateforme de Randonnée",
-        company: "Team Technology",
-        location: "Tunisie",
-        type: "Stage Saisonnier",
-        description:
-          "Développement backend d'un site de réservation et découverte de circuits de randonnée.",
-        achievements: [
-          "Gestion des catégories et circuits",
-          "Mise en place de l'authentification sécurisée",
-          "Intégration Laravel + Bootstrap",
-          "JavaScript pour l'interactivité"
-        ],
-        technologies: ["Laravel", "Bootstrap", "JavaScript", "Authentification"],
-        color: "from-green-500 to-emerald-500"
-      },
-      {
-        id: 3,
-        period: "2024 - 2025",
-        role: "Développeur Frontend – Plateforme E-commerce",
+        period: "2025",
+        role: "Développeuse d'application web e-commerce",
         company: "Projet Académique",
-        location: "Tunisie",
-        type: "Projet Académique",
-        description: "Développement frontend d'un site e-commerce interactif.",
+        location: "Institut International de Technologie Sfax",
+        type: "Projet Universitaire",
+        description:
+          "Développement d'une application e-commerce avec .NET pour la gestion des ventes et des clients.",
         achievements: [
-          "Création de l'interface utilisateur",
-          "Mise en place du système panier",
-          "Interactions JavaScript",
-          "Responsive design complet"
+          "Création d'une application e-commerce complète",
+          "Gestion des ventes et des clients",
+          "Création de diagrammes de classe et de cas d'utilisation",
+          "Site e-commerce type 'Amazon' avec HTML, CSS, JavaScript"
         ],
-        technologies: ["HTML", "CSS", "JavaScript"],
+        technologies: [".NET", "HTML", "CSS", "JavaScript", "UML"],
         color: "from-blue-500 to-cyan-500"
       },
       {
-        id: 4,
-        period: "2025 - 2026",
-        role: "Développeur Full-Stack – Application Restaurant",
+        id: 3,
+        period: "2025",
+        role: "Développeuse d'application Spring Boot",
         company: "Projet Académique",
-        location: "Tunisie",
-        type: "Projet Académique",
+        location: "Institut International de Technologie Sfax",
+        type: "Projet Universitaire",
         description:
-          "Développement backend et frontend pour la gestion des commandes et menus.",
+          "Développement d'une application Spring Boot pour la gestion d'une bibliothèque.",
         achievements: [
-          "API REST testée avec Postman",
-          "CRUD complet",
-          "Vues Thymeleaf",
-          "Connexion MySQL via Spring Boot"
+          "Gestion des clients, livres et réservations",
+          "Création de diagrammes de classe et de cas d'utilisation",
+          "Architecture MVC robuste",
+          "Base de données relationnelle"
         ],
-        technologies: ["Java", "Spring Boot", "MySQL", "Thymeleaf", "REST API"],
+        technologies: ["Spring Boot", "Java", "MySQL", "UML"],
         color: "from-indigo-500 to-purple-500"
       },
       {
-        id: 5,
-        period: "2025 - 2026",
-        role: "Développeur Full-Stack – E-commerce Cosmétique",
+        id: 4,
+        period: "2025",
+        role: "Développeuse d'application mobile Flutter",
         company: "Projet Académique",
-        location: "Tunisie",
-        type: "Projet Académique",
+        location: "Institut International de Technologie Sfax",
+        type: "Projet Mobile",
         description:
-          "Développement backend et intégration frontend pour la gestion des produits et utilisateurs.",
+          "Développement d'une application mobile Flutter pour la gestion d'un restaurant.",
         achievements: [
-          "Authentification avec ASP.NET Identity",
-          "CRUD Produit & Utilisateurs",
-          "Entity Framework + ADO.NET",
-          "Bootstrap responsive"
+          "Interface utilisateur moderne avec Flutter",
+          "Gestion complète des fonctionnalités restaurant",
+          "Expérience utilisateur optimisée",
+          "Application cross-platform"
         ],
-        technologies: ["ASP.NET MVC", "Entity Framework", "ADO.NET", "Bootstrap", "Identity"],
-        color: "from-pink-500 to-rose-500"
+        technologies: ["Flutter", "Dart", "Mobile Development"],
+        color: "from-sky-500 to-blue-500"
+      },
+      {
+        id: 5,
+        period: "2025",
+        role: "Développeuse d'application web microservices",
+        company: "Projet Académique",
+        location: "Institut International de Technologie Sfax",
+        type: "Projet Avancé",
+        description:
+          "Développement d'une application web basée sur une architecture microservices pour la gestion d'un restaurant.",
+        achievements: [
+          "Architecture microservices avec Spring Boot",
+          "Base de données MySQL",
+          "Services indépendants et scalables",
+          "API REST bien structurée"
+        ],
+        technologies: ["Spring Boot", "Microservices", "MySQL", "REST API"],
+        color: "from-orange-500 to-red-500"
       },
       {
         id: 6,
-        period: "2025 - 2026",
-        role: "Développeur Flutter – Application MedAssist",
+        period: "2024",
+        role: "Développeuse de site web et base de données",
         company: "Projet Académique",
-        location: "Tunisie",
-        type: "Projet Mobile",
+        location: "Institut International de Technologie Sfax",
+        type: "Projet Universitaire",
         description:
-          "Conception et développement d'une application mobile de gestion médicale.",
+          "Développement d'un site web et d'une base de données pour divers projets académiques.",
         achievements: [
-          "UI Flutter responsive",
-          "Firebase Authentication",
-          "Communication instantanée",
-          "Gestion des rendez-vous et dossiers patients"
+          "Site web d'une pâtisserie sucrée avec HTML, CSS, JavaScript",
+          "Projet base de données : gestion de voyages avec SQL Server",
+          "Gestion des clients, réservations, employés et hôtels",
+          "Conception et implémentation de schémas de base de données"
         ],
-        technologies: ["Flutter", "Dart", "Firebase", "UI Responsive"],
-        color: "from-sky-500 to-blue-500"
+        technologies: ["HTML", "CSS", "JavaScript", "SQL Server", "Database Design"],
+        color: "from-pink-500 to-rose-500"
       }
+    ],
+
+    education: [
+      {
+        period: "2023 - Présent",
+        degree: "Licence en Informatique",
+        speciality: "Génie Logiciel et Systèmes d'Information",
+        institution: "Institut International de Technologie - Sfax",
+        icon: <FaUniversity className="text-2xl" />,
+        color: "from-blue-600 to-cyan-600"
+      }
+      // Baccalauréat retiré comme demandé
     ]
   };
 
@@ -135,13 +148,13 @@ const Experience = () => {
           <div className="text-center mb-12">
             <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-full text-sm font-bold shadow-lg mb-6">
               <FaStar className="text-yellow-300" />
-              Parcours Professionnel
+              Étudiante en Génie Logiciel
             </div>
             <h1 className="text-5xl font-black text-gray-900 mb-4">
-              Mon <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">Expérience</span>
+              Mon <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">Parcours</span>
             </h1>
             <p className="text-xl text-gray-700 max-w-3xl mx-auto font-medium">
-              {user.experience} d'expérience dans le développement web et mobile
+              {user.experience} dans le développement web, mobile et l'intelligence artificielle
             </p>
           </div>
 
@@ -153,7 +166,11 @@ const Experience = () => {
                 <p className="text-xl font-bold bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent mb-4">
                   {user.title}
                 </p>
-                <p className="text-gray-700 leading-relaxed">{user.bio}</p>
+                <p className="text-gray-700 leading-relaxed mb-6">{user.bio}</p>
+                <div className="inline-flex items-center gap-3 bg-gradient-to-r from-green-50 to-emerald-50 px-6 py-3 rounded-xl">
+                  <FaBriefcase className="text-green-600 text-xl" />
+                  <span className="font-bold text-green-700">{user.availability}</span>
+                </div>
               </div>
               
               <div className="space-y-4">
@@ -169,9 +186,24 @@ const Experience = () => {
                   <span className="text-blue-600 text-xl">📱</span>
                   <span className="font-semibold text-gray-800">{user.phone}</span>
                 </div>
-                <div className="flex items-center gap-3 bg-gradient-to-r from-green-50 to-emerald-50 p-4 rounded-xl">
-                  <FaBriefcase className="text-green-600 text-xl" />
-                  <span className="font-bold text-green-700">{user.availability}</span>
+                
+                {/* Education Section */}
+                <div className="pt-4 border-t border-blue-100">
+                  <h4 className="text-lg font-bold text-gray-900 mb-3 flex items-center gap-2">
+                    <FaGraduationCap className="text-blue-600" />
+                    Formation Académique
+                  </h4>
+                  {user.education.map((edu, index) => (
+                    <div key={index} className="mb-3 last:mb-0">
+                      <div className="flex items-center gap-2 mb-1">
+                        <span className="text-sm font-semibold text-blue-700">{edu.period}</span>
+                      </div>
+                      <p className="font-medium text-gray-800">{edu.degree} - {edu.speciality}</p>
+                      {edu.institution && (
+                        <p className="text-sm text-gray-600">{edu.institution}</p>
+                      )}
+                    </div>
+                  ))}
                 </div>
               </div>
             </div>
@@ -182,6 +214,15 @@ const Experience = () => {
       {/* Experiences Timeline */}
       <div className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-black text-gray-900 mb-4">
+              Mes <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">Projets</span>
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Projets académiques et expériences professionnelles développés durant mon parcours universitaire
+            </p>
+          </div>
+          
           <div className="space-y-12">
             {user.experiences.map((exp, index) => (
               <div 
@@ -195,7 +236,7 @@ const Experience = () => {
                     <div className="flex-1">
                       <div className="flex items-center gap-3 mb-3">
                         <div className={`w-12 h-12 bg-gradient-to-br ${exp.color} rounded-xl flex items-center justify-center text-white font-bold shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all`}>
-                          {index + 1}
+                          <FaProjectDiagram className="text-xl" />
                         </div>
                         <div>
                           <div className="flex items-center gap-2 text-blue-600 font-bold mb-1">
@@ -234,7 +275,7 @@ const Experience = () => {
                   <div className="mb-6">
                     <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide flex items-center gap-2">
                       <div className="w-1 h-5 bg-gradient-to-b from-blue-600 to-cyan-600 rounded-full"></div>
-                      Réalisations clés
+                      Réalisations
                     </h4>
                     <div className="grid sm:grid-cols-2 gap-3">
                       {exp.achievements.map((achievement, idx) => (
@@ -252,7 +293,7 @@ const Experience = () => {
                   <div>
                     <h4 className="text-sm font-bold text-gray-900 mb-4 uppercase tracking-wide flex items-center gap-2">
                       <div className="w-1 h-5 bg-gradient-to-b from-blue-600 to-cyan-600 rounded-full"></div>
-                      Technologies
+                      Technologies utilisées
                     </h4>
                     <div className="flex flex-wrap gap-2">
                       {exp.technologies.map((tech, idx) => (
@@ -280,7 +321,7 @@ const Experience = () => {
               Intéressé par mon profil ?
             </h2>
             <p className="text-xl text-blue-100 mb-10">
-              N'hésitez pas à me contacter pour discuter de vos projets
+              En recherche d'un stage PFE pour finaliser ma licence en génie logiciel
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button className="bg-white text-blue-600 px-10 py-5 rounded-2xl font-bold hover:bg-blue-50 transition-all shadow-xl hover:shadow-2xl transform hover:scale-105">

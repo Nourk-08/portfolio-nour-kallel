@@ -1,14 +1,14 @@
 import React from 'react';
-import { FaCode, FaRocket, FaUsers, FaLightbulb, FaCheckCircle, FaGraduationCap, FaStar } from 'react-icons/fa';
+import { FaCode, FaRocket, FaUsers, FaLightbulb, FaCheckCircle, FaGraduationCap, FaStar, FaBrain, FaLeaf } from 'react-icons/fa';
 
 const About = () => {
   const user = {
-    name: "Eya Fersi",
+    name: "Kallel Nour",
     title: "Développeuse Full-Stack & Créatrice de Solutions Digitales",
     tagline: "Allier créativité, technologie et performance",
     
     mainDescription: 
-      "Développeuse passionnée par la création de plateformes web modernes, j'accompagne les entreprises et professionnels dans leur transformation digitale. Mon objectif : concevoir des solutions simples, performantes et élégantes, adaptées aux besoins réels des utilisateurs.",
+      "Développeuse passionnée par la création de plateformes web modernes en intégrant l'IA, j'accompagne les entreprises et professionnels dans leur transformation digitale. Mon objectif : concevoir des solutions simples, performantes et élégantes, adaptées aux besoins réels des utilisateurs.",
 
     mission: 
       "Je m'engage à offrir des services de développement fiables, rapides et basés sur les meilleures technologies modernes, en garantissant une excellente expérience utilisateur et une performance optimale.",
@@ -25,7 +25,7 @@ const About = () => {
         icon: <FaCode className="text-3xl" />,
         title: "Développement moderne",
         description: 
-          "Création d'applications web performantes en React, Laravel et ASP.NET, avec une architecture claire et un code maintenable.",
+          "Création d'applications web performantes en React et ASP.NET, avec une architecture claire et un code maintenable.",
         color: "from-blue-500 to-cyan-500"
       },
       {
@@ -36,11 +36,11 @@ const About = () => {
         color: "from-orange-500 to-red-500"
       },
       {
-        icon: <FaUsers className="text-3xl" />,
-        title: "Collaboration & écoute",
+        icon: <FaBrain className="text-3xl" />,
+        title: "Projet IA : Détection d'oliviers",
         description: 
-          "Chaque projet commence par une compréhension précise des besoins pour créer des solutions parfaitement adaptées.",
-        color: "from-green-500 to-emerald-500"
+          "Développement d'une application web Flask avec IA pour la détection et analyse d'oliviers à partir d'images satellitaires.",
+        color: "from-green-600 to-emerald-600"
       },
       {
         icon: <FaLightbulb className="text-3xl" />,
@@ -52,13 +52,14 @@ const About = () => {
     ],
 
     expertise: [
-      "Développement d'applications web avec React.js, Laravel et ASP.NET MVC",
+      "Développement d'applications web avec React.js et ASP.NET MVC",
+      "Création d'une application de détection d'oliviers avec IA utilisant Flask et TensorFlow pour l'analyse d'images satellitaires et agricoles",
       "Création de plateformes e-commerce avec gestion de panier et paiement",
       "Développement mobile Flutter (UI, intégration API, IA légère)",
       "Conception de bases de données avec MySQL, SQL Server et PostgreSQL",
       "Création d'interfaces modernes avec TailwindCSS & Bootstrap",
       "Intégration API REST, authentification JWT & sécurité",
-      "Optimisation SEO et performance web"
+      "Optimisation SEO et performance web",
     ],
 
     values: [
@@ -267,9 +268,9 @@ const About = () => {
                 <button className="w-full sm:w-auto rounded-2xl bg-white px-8 py-4 text-lg font-bold text-blue-600 shadow-xl hover:bg-blue-50 transition-all transform hover:scale-105">
                   Me contacter
                 </button>
-                <button className="w-full sm:w-auto rounded-2xl border-2 border-white px-8 py-4 text-lg font-bold text-white hover:bg-white/10 transition-all">
-                  Voir mes projets
-                </button>
+               <button className="w-full sm:w-auto rounded-2xl bg-white px-8 py-4 text-lg font-bold text-blue-600 shadow-xl hover:bg-blue-50 transition-all transform hover:scale-105">
+               Voir mes projets
+              </button>
               </div>
             </div>
           </div>
